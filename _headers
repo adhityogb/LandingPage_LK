@@ -1,0 +1,6 @@
+# Prevent duplicate search results on Cloudflare Pages hostnames only.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
